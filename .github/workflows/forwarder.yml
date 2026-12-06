@@ -2,7 +2,7 @@ name: Forward Telegram messages
 
 on:
   schedule:
-    - cron: "*/30 * * * *"   # every 15 min (GitHub may delay it a bit)
+    - cron: "*/15 * * * *"   # every 15 min (GitHub may delay it a bit)
   workflow_dispatch:
 
 permissions:
